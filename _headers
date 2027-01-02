@@ -3,7 +3,7 @@
   X-Frame-Options: DENY
   Referrer-Policy: no-referrer
   Permissions-Policy: camera=(), microphone=(), geolocation=()
-  Content-Security-Policy: default-src 'none'; script-src 'sha256-+867YFN0Z9aPejMgkbjeQ0/GddwTcnpZWKEiSdCnEcY='; style-src 'unsafe-inline'; img-src data:; connect-src 'self'; form-action 'self'; base-uri 'none'; frame-ancestors 'none'
+  Content-Security-Policy: default-src 'none'; script-src 'sha256-3QrGQPEumTbXc7ylGqd6p5lIQDuvPHfdQvu/TnGHbmY='; style-src 'unsafe-inline'; img-src data:; connect-src 'self'; form-action 'self'; base-uri 'none'; frame-ancestors 'none'
 /catalog.json
   Cache-Control: no-store
 /
